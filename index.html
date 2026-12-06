@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOUND ZÉ — Loja de Vinis & Álbuns</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER FIXO COM NAVEGAÇÃO POR GÊNEROS E ABAS ESPECIAIS -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="brand-logo">SOUND ZÉ</a>
+
+            <nav aria-label="Navegação por gêneros e categorias">
+                <ul class="nav-menu">
+                    <li><a href="#pop">Pop</a></li>
+                    <li><a href="#alt-indie">Alt-Pop & Indie</a></li>
+                    <li><a href="#rnb-soul">R&B & Soul</a></li>
+                    <li><a href="#kpop">K-Pop</a></li>
+                    <li><a href="#exclusivos" class="nav-highlight">Exclusivos</a></li>
+                    <li><a href="#promocoes" class="nav-promo">Promoções</a></li>
+                    <li><a href="#esgotados">Esgotados</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <img src="img/lupa-arredondada.png" alt="Buscar">
+                    <input type="text" id="searchInput" placeholder="Buscar álbum, artista ou gênero..." aria-label="Buscar">
+                </div>
+
+                <button type="button" class="auth-trigger" id="openAuthBtn">
+                    <span id="userStatusText">Entrar</span>
+                </button>
+
+                <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Abrir carrinho de compras">
+                    <img src="img/carrinho-de-compras.png" alt="Carrinho">
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER ROTATIVO ANIMADO NO TOPO -->
+    <section class="hero-slider" aria-label="Destaques em Vinil">
+        <div class="slides-track" id="slidesTrack">
+            <div class="slide active">
+                <img src="img/banner britney.jpg" alt="Coleção Especial em Vinil">
+                <div class="slide-overlay">
+                    <span class="slide-tag">Edições de Colecionador</span>
+                    <h2>Prensagens Exclusivas & Clássicos</h2>
+                    <p>Vinis coloridos, capas alternativas, singles autografados e edições comemorativas.</p>
+                    <a href="#exclusivos" class="btn-banner">Ver Exclusivos</a>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="img/banner britney 2.jpg" alt="Promoções em Vinil">
+                <div class="slide-overlay">
+                    <span class="slide-tag">Ofertas da Semana</span>
+                    <h2>Seleção em Promoção</h2>
+                    <p>Descontos especiais em LPs, EPs e singles selecionados por gênero.</p>
+                    <a href="#promocoes" class="btn-banner">Aproveitar Promoções</a>
+                </div>
+            </div>
+        </div>
+
+        <button type="button" class="slider-arrow prev" id="prevSlideBtn" aria-label="Banner anterior">❮</button>
+        <button type="button" class="slider-arrow next" id="nextSlideBtn" aria-label="Próximo banner">❯</button>
+
+        <div class="slider-dots" id="sliderDots">
+            <button type="button" class="dot active" data-index="0" aria-label="Slide 1"></button>
+            <button type="button" class="dot" data-index="1" aria-label="Slide 2"></button>
+        </div>
+    </section>
+
+    <main>
+        <div class="intro-banner reveal">
+            <h1>Catálogo por Gênero & Curadoria</h1>
+            <p>Explore nosso acervo dividido por estilos musicais, prensagens exclusivas, ofertas e itens de arquivo.</p>
+        </div>
+
+        <!-- BARRA DE FILTRO RÁPIDO POR ABA -->
+        <div class="category-pills reveal" role="tablist" aria-label="Filtro rápido de categorias">
+            <button type="button" class="pill-btn active" data-filter="all">Todos</button>
+            <button type="button" class="pill-btn" data-filter="pop">Pop</button>
+            <button type="button" class="pill-btn" data-filter="alt-indie">Alt-Pop & Indie</button>
+            <button type="button" class="pill-btn" data-filter="rnb-soul">R&B & Soul</button>
+            <button type="button" class="pill-btn" data-filter="kpop">K-Pop</button>
+            <button type="button" class="pill-btn" data-filter="exclusivos">Exclusivos</button>
+            <button type="button" class="pill-btn" data-filter="promocoes">Promoções</button>
+            <button type="button" class="pill-btn" data-filter="esgotados">Esgotados</button>
+        </div>
+
+        <div id="no-results">
+            Nenhum disco encontrado para a sua busca.
+        </div>
+
+        <!-- ==================== 1. POP ==================== -->
+        <section id="pop" class="category-section reveal" data-category="pop">
+            <div class="section-header-row">
+                <h2 class="category-title">Pop</h2>
+                <span class="section-subtitle">Álbuns de estúdio, relançamentos e clássicos do Pop</span>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/vinil ariana grande eternal sunshine.webp" alt="Eternal Sunshine">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Eternal Sunshine (Vinil)</h4>
+                    <span class="product-volume">Pop • LP Standard</span>
+                    <span class="product-price">R$ 289,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/positions album ariana grande.webp" alt="Positions">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Positions</h4>
+                    <span class="product-volume">Pop • LP Vinil</span>
+                    <span class="product-price">R$ 269,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/short n sweete sabrina carpenter.jpg" alt="Short n' Sweet">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Short n' Sweet</h4>
+                    <span class="product-volume">Pop • LP</span>
+                    <span class="product-price">R$ 289,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/mans best friend sabrina album.webp" alt="Man's Best Friend">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Man's Best Friend</h4>
+                    <span class="product-volume">Pop • LP</span>
+                    <span class="product-price">R$ 299,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/vinil 1989 taylor swift taylo's version.webp" alt="1989 Taylor's Version">
+                    </div>
+                    <span class="product-brand">Taylor Swift</span>
+                    <h4 class="product-name">1989 (Taylor's Version)</h4>
+                    <span class="product-volume">Pop • 2LP</span>
+                    <span class="product-price">R$ 349,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/speak now taylor swift taylor's version.webp" alt="Speak Now Taylor's Version">
+                    </div>
+                    <span class="product-brand">Taylor Swift</span>
+                    <h4 class="product-name">Speak Now (Taylor's Version)</h4>
+                    <span class="product-volume">Country Pop • 3LP</span>
+                    <span class="product-price">R$ 389,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/midnights taylor album.webp" alt="Midnights">
+                    </div>
+                    <span class="product-brand">Taylor Swift</span>
+                    <h4 class="product-name">Midnights</h4>
+                    <span class="product-volume">Synth-Pop • LP</span>
+                    <span class="product-price">R$ 299,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/baby one more time britney.jpg" alt="...Baby One More Time">
+                    </div>
+                    <span class="product-brand">Britney Spears</span>
+                    <h4 class="product-name">...Baby One More Time</h4>
+                    <span class="product-volume">Pop Clássico • LP</span>
+                    <span class="product-price">R$ 269,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/ops i din't again britney.webp" alt="Oops!... I Did It Again">
+                    </div>
+                    <span class="product-brand">Britney Spears</span>
+                    <h4 class="product-name">Oops!... I Did It Again</h4>
+                    <span class="product-volume">Pop Clássico • LP</span>
+                    <span class="product-price">R$ 279,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/blackout britney album.webp" alt="Blackout">
+                    </div>
+                    <span class="product-brand">Britney Spears</span>
+                    <h4 class="product-name">Blackout</h4>
+                    <span class="product-volume">Electro-Pop • LP</span>
+                    <span class="product-price">R$ 289,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/addison-addison rae.webp" alt="Addison">
+                    </div>
+                    <span class="product-brand">Addison Rae</span>
+                    <h4 class="product-name">Addison (Álbum)</h4>
+                    <span class="product-volume">Pop • LP</span>
+                    <span class="product-price">R$ 269,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/Dangerous Womnan vinil duplo.webp" alt="Dangerous Woman Vinil Duplo">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Dangerous Woman (Vinil Duplo)</h4>
+                    <span class="product-volume">Pop • 2LP</span>
+                    <span class="product-price">R$ 319,90</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== 2. ALT-POP & INDIE ==================== -->
+        <section id="alt-indie" class="category-section reveal" data-category="alt-indie">
+            <div class="section-header-row">
+                <h2 class="category-title">Alt-Pop & Indie</h2>
+                <span class="section-subtitle">Sonoridades alternativas, hyperpop e indie contemporâneo</span>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/HIT ME HARD AND SOFT - billie eilish album.webp" alt="HIT ME HARD AND SOFT">
+                    </div>
+                    <span class="product-brand">Billie Eilish</span>
+                    <h4 class="product-name">HIT ME HARD AND SOFT</h4>
+                    <span class="product-volume">Alt-Pop • Eco-Vinyl</span>
+                    <span class="product-price">R$ 299,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/billie album WHEN WE ALL FALL ASLEEP WHERE DO WE GO.jpg" alt="WHEN WE ALL FALL ASLEEP">
+                    </div>
+                    <span class="product-brand">Billie Eilish</span>
+                    <h4 class="product-name">WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?</h4>
+                    <span class="product-volume">Alt-Pop • LP</span>
+                    <span class="product-price">R$ 279,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/brat charli xcx.jpg" alt="BRAT">
+                    </div>
+                    <span class="product-brand">Charli XCX</span>
+                    <h4 class="product-name">BRAT</h4>
+                    <span class="product-volume">Hyperpop / Club • LP</span>
+                    <span class="product-price">R$ 289,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/guess featuring. billie eilish single de charli xcx.webp" alt="Guess feat Billie Eilish">
+                    </div>
+                    <span class="product-brand">Charli XCX & Billie Eilish</span>
+                    <h4 class="product-name">Guess (feat. Billie Eilish)</h4>
+                    <span class="product-volume">Electro / Alt-Pop • Single 7"</span>
+                    <span class="product-price">R$ 149,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/nessa barrett aftercare.webp" alt="Aftercare">
+                    </div>
+                    <span class="product-brand">Nessa Barrett</span>
+                    <h4 class="product-name">Aftercare</h4>
+                    <span class="product-volume">Dark Pop / Alt • LP</span>
+                    <span class="product-price">R$ 259,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/nessa barrett young forever.jpg" alt="Young Forever">
+                    </div>
+                    <span class="product-brand">Nessa Barrett</span>
+                    <h4 class="product-name">Young Forever</h4>
+                    <span class="product-volume">Alt-Pop • LP</span>
+                    <span class="product-price">R$ 249,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/malcom todd sweet boy album.webp" alt="Sweet Boy">
+                    </div>
+                    <span class="product-brand">Malcolm Todd</span>
+                    <h4 class="product-name">Sweet Boy</h4>
+                    <span class="product-volume">Indie Pop • LP</span>
+                    <span class="product-price">R$ 259,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/mermaidonmars Spellbook album.jpg" alt="Spellbook">
+                    </div>
+                    <span class="product-brand">Mermaidonmars</span>
+                    <h4 class="product-name">Spellbook</h4>
+                    <span class="product-volume">Indie / Dream Pop • LP</span>
+                    <span class="product-price">R$ 249,90</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== 3. R&B & SOUL ==================== -->
+        <section id="rnb-soul" class="category-section reveal" data-category="rnb-soul">
+            <div class="section-header-row">
+                <h2 class="category-title">R&B & Soul</h2>
+                <span class="section-subtitle">Batidas envolventes, vocais marcantes e registros ao vivo</span>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/anit rihanna album.jpg" alt="ANTI">
+                    </div>
+                    <span class="product-brand">Rihanna</span>
+                    <h4 class="product-name">ANTI</h4>
+                    <span class="product-volume">Alt-R&B • 2LP</span>
+                    <span class="product-price">R$ 329,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/ariana grande yours trully vinil.webp" alt="Yours Truly">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Yours Truly</h4>
+                    <span class="product-volume">Pop / R&B • LP</span>
+                    <span class="product-price">R$ 259,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/k bye for now (swt live) ariana grande.jpg" alt="K Bye For Now SWT Live">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">K Bye For Now (SWT Live)</h4>
+                    <span class="product-volume">R&B / Pop Ao Vivo • 3LP</span>
+                    <span class="product-price">R$ 419,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/ariana ep christmas & chill.webp" alt="Christmas & Chill">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Christmas & Chill (EP)</h4>
+                    <span class="product-volume">Trap-Soul / R&B • EP</span>
+                    <span class="product-price">R$ 199,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/Stuck With U de Ariana Grande e Justin Bieber.jpg" alt="Stuck With U">
+                    </div>
+                    <span class="product-brand">Ariana Grande & Justin Bieber</span>
+                    <h4 class="product-name">Stuck With U (Single)</h4>
+                    <span class="product-volume">R&B / Soul • Single 7"</span>
+                    <span class="product-price">R$ 139,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/boyfriend (feat Social House) de ariana grande.webp" alt="Boyfriend">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Boyfriend (feat. Social House)</h4>
+                    <span class="product-volume">Pop-R&B • Single 7"</span>
+                    <span class="product-price">R$ 129,90</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== 4. K-POP ==================== -->
+        <section id="kpop" class="category-section reveal" data-category="kpop">
+            <div class="section-header-row">
+                <h2 class="category-title">K-Pop</h2>
+                <span class="section-subtitle">Lançamentos globais, solos e edições especiais em vinil</span>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/the album blackpink.jpg" alt="THE ALBUM">
+                    </div>
+                    <span class="product-brand">BLACKPINK</span>
+                    <h4 class="product-name">THE ALBUM</h4>
+                    <span class="product-volume">K-Pop • LP</span>
+                    <span class="product-price">R$ 319,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/jennie ruby.webp" alt="Ruby">
+                    </div>
+                    <span class="product-brand">JENNIE</span>
+                    <h4 class="product-name">Ruby</h4>
+                    <span class="product-volume">K-Pop / R&B • LP</span>
+                    <span class="product-price">R$ 309,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/katseye beautiful chaos ep.jpg" alt="Beautiful Chaos EP">
+                    </div>
+                    <span class="product-brand">KATSEYE</span>
+                    <h4 class="product-name">Beautiful Chaos (EP)</h4>
+                    <span class="product-volume">Global Pop / K-Pop • EP</span>
+                    <span class="product-price">R$ 239,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/katseye Ganarly & Gabriela.jpg" alt="Gnarly & Gabriela">
+                    </div>
+                    <span class="product-brand">KATSEYE</span>
+                    <h4 class="product-name">Gnarly & Gabriela (Single)</h4>
+                    <span class="product-volume">K-Pop • Single 7"</span>
+                    <span class="product-price">R$ 149,90</span>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/katseye viniyl touch.webp" alt="Touch">
+                    </div>
+                    <span class="product-brand">KATSEYE</span>
+                    <h4 class="product-name">Touch (Vinyl)</h4>
+                    <span class="product-volume">K-Pop • Single 7"</span>
+                    <span class="product-price">R$ 139,90</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== 5. EDIÇÕES EXCLUSIVAS ==================== -->
+        <section id="exclusivos" class="category-section reveal" data-category="exclusivos">
+            <div class="section-header-row">
+                <h2 class="category-title">Edições Exclusivas</h2>
+                <span class="section-subtitle">Capas alternativas, prensagens coloridas, autografados e aniversários</span>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/ari eternal sunshine brigther days ahead vinil duplo.webp" alt="Eternal Sunshine Brighter Days Ahead">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Eternal Sunshine: Brighter Days Ahead (Vinil Duplo)</h4>
+                    <span class="product-volume">Exclusivo • 2LP Deluxe</span>
+                    <span class="product-price">R$ 369,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/Vinil Ariana Grande - eternal sunshine deluxe brighter days ahead capa alternativa.webp" alt="Eternal Sunshine Capa Alternativa">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Eternal Sunshine Deluxe (Capa Alternativa)</h4>
+                    <span class="product-volume">Exclusivo • 2LP</span>
+                    <span class="product-price">R$ 389,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/thank u next album ariana grande vinil duplo rosa e transparente marm.webp" alt="Thank U Next Rosa">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Thank U, Next (Vinil Duplo Rosa & Transparente Marmorizado)</h4>
+                    <span class="product-volume">Exclusivo • 2LP Colorido</span>
+                    <span class="product-price">R$ 349,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/Thank U, Next Orchid & Black Swirl Vinyl 2LP, Ariana Grande.jpg" alt="Thank U Next Orchid & Black Swirl">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Thank U, Next (Orchid & Black Swirl Vinyl)</h4>
+                    <span class="product-volume">Exclusivo • 2LP Swirl</span>
+                    <span class="product-price">R$ 359,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/sweetener ariana album vinil suplo exclusivo.webp" alt="Sweetener Vinil Duplo Exclusivo">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Sweetener (Vinil Duplo Exclusivo)</h4>
+                    <span class="product-volume">Exclusivo • 2LP</span>
+                    <span class="product-price">R$ 329,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/sweetener capa alternativa com vinil duplo.jpg" alt="Sweetener Capa Alternativa Vinil Duplo">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Sweetener (Capa Alternativa com Vinil Duplo)</h4>
+                    <span class="product-volume">Exclusivo • 2LP</span>
+                    <span class="product-price">R$ 339,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/sweetener capa alternativa.jpg" alt="Sweetener Capa Alternativa">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Sweetener (Capa Alternativa)</h4>
+                    <span class="product-volume">Exclusivo • LP</span>
+                    <span class="product-price">R$ 279,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/Dangerous Woman aniver de 10 anos ariana grande vinil duplo.webp" alt="Dangerous Woman 10 Anos">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Dangerous Woman — Aniversário de 10 Anos</h4>
+                    <span class="product-volume">Edição Comemorativa • 2LP</span>
+                    <span class="product-price">R$ 379,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/my everything anivsersario de 10 anos.jpg" alt="My Everything 10 Anos">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">My Everything — Aniversário de 10 Anos</h4>
+                    <span class="product-volume">Edição Comemorativa • LP</span>
+                    <span class="product-price">R$ 329,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/petal ariana grande album cloudy gray girlstore exclusive.webp" alt="Cloudy Gray Girlstore Exclusive">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Edição Cloudy Gray (Girlstore Exclusive)</h4>
+                    <span class="product-volume">Exclusivo • LP Cinza</span>
+                    <span class="product-price">R$ 319,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/petal ariana grande pavement marble.jpg" alt="Pavement Marble">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Edição Pavement Marble</h4>
+                    <span class="product-volume">Exclusivo • LP Marmorizado</span>
+                    <span class="product-price">R$ 319,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/happier than ever album billie eilish pale yellow exclusivo.jpg" alt="Happier Than Ever Pale Yellow">
+                    </div>
+                    <span class="product-brand">Billie Eilish</span>
+                    <h4 class="product-name">Happier Than Ever (Pale Yellow Exclusivo)</h4>
+                    <span class="product-volume">Exclusivo • 2LP Amarelo</span>
+                    <span class="product-price">R$ 349,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/short n sweet deluxe vinil duplo.jpg" alt="Short n Sweet Deluxe">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Short n' Sweet Deluxe (Vinil Duplo)</h4>
+                    <span class="product-volume">Exclusivo • 2LP Deluxe</span>
+                    <span class="product-price">R$ 359,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/sabrina-carpenter-buy-me-presents-tiny-vinyl-b18fcea4fc8fc46e5e17939551159621-1024-1024.webp" alt="Buy Me Presents Tiny Vinyl">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Buy Me Presents (Tiny Vinyl)</h4>
+                    <span class="product-volume">Edição Especial • Mini Vinil</span>
+                    <span class="product-price">R$ 119,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/diet pepsi single autografado addison rae exclusivo.jpg" alt="Diet Pepsi Autografado">
+                    </div>
+                    <span class="product-brand">Addison Rae</span>
+                    <h4 class="product-name">Diet Pepsi (Single Autografado Exclusivo)</h4>
+                    <span class="product-volume">Autografado • Single 7"</span>
+                    <span class="product-price">R$ 229,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/nessa barrett aftercare deluxe.webp" alt="Aftercare Deluxe">
+                    </div>
+                    <span class="product-brand">Nessa Barrett</span>
+                    <h4 class="product-name">Aftercare (Deluxe)</h4>
+                    <span class="product-volume">Exclusivo • 2LP</span>
+                    <span class="product-price">R$ 319,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/nessa barrett pretty posion aniversario de 5 anos.webp" alt="Pretty Poison 5 Anos">
+                    </div>
+                    <span class="product-brand">Nessa Barrett</span>
+                    <h4 class="product-name">Pretty Poison — Aniversário de 5 Anos</h4>
+                    <span class="product-volume">Edição Comemorativa • LP</span>
+                    <span class="product-price">R$ 279,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/nessa exclusivo young forever extended.jpg" alt="Young Forever Extended Exclusivo">
+                    </div>
+                    <span class="product-brand">Nessa Barrett</span>
+                    <h4 class="product-name">Young Forever (Extended Exclusivo)</h4>
+                    <span class="product-volume">Exclusivo • 2LP</span>
+                    <span class="product-price">R$ 299,90</span>
+                </article>
+
+                <article class="product-card exclusive-card">
+                    <div class="product-image-wrapper">
+                        <img src="img/Tough Love nessa barrett Vinil duplo Preto e Vermelho.webp" alt="Tough Love Vinil Duplo Preto e Vermelho">
+                    </div>
+                    <span class="product-brand">Nessa Barrett</span>
+                    <h4 class="product-name">Tough Love (Vinil Duplo Preto e Vermelho)</h4>
+                    <span class="product-volume">Exclusivo • 2LP Colorido</span>
+                    <span class="product-price">R$ 309,90</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== 6. PROMOÇÕES ==================== -->
+        <section id="promocoes" class="category-section reveal" data-category="promocoes">
+            <div class="section-header-row">
+                <h2 class="category-title">Promoções</h2>
+                <span class="section-subtitle">Descontos especiais por tempo limitado</span>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card promo-card" data-discount="25% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/my everything ariana.jpg" alt="My Everything">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">My Everything</h4>
+                    <span class="product-volume">Pop • LP</span>
+                    <span class="product-old-price">R$ 269,90</span>
+                    <span class="product-price">R$ 199,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="22% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/singular act I sabrina.jpg" alt="Singular Act I">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Singular: Act I</h4>
+                    <span class="product-volume">Pop • LP</span>
+                    <span class="product-old-price">R$ 249,90</span>
+                    <span class="product-price">R$ 194,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="20% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/ep billie don't smile at me.jpg" alt="Don't Smile At Me EP">
+                    </div>
+                    <span class="product-brand">Billie Eilish</span>
+                    <h4 class="product-name">Don't Smile At Me (EP)</h4>
+                    <span class="product-volume">Alt-Pop • EP Vinil</span>
+                    <span class="product-old-price">R$ 219,90</span>
+                    <span class="product-price">R$ 175,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="30% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/everything i wanted single billie eilish.webp" alt="Everything I Wanted Single">
+                    </div>
+                    <span class="product-brand">Billie Eilish</span>
+                    <h4 class="product-name">Everything I Wanted (Single)</h4>
+                    <span class="product-volume">Alt-Pop • Single 12"</span>
+                    <span class="product-old-price">R$ 159,90</span>
+                    <span class="product-price">R$ 111,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="25% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/billie eilish come out and play single.webp" alt="Come Out and Play Single">
+                    </div>
+                    <span class="product-brand">Billie Eilish</span>
+                    <h4 class="product-name">Come Out and Play (Single)</h4>
+                    <span class="product-volume">Alt-Pop • Single 7"</span>
+                    <span class="product-old-price">R$ 139,90</span>
+                    <span class="product-price">R$ 104,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="20% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/sabrina single espresso.webp" alt="Espresso Single">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Espresso (Single)</h4>
+                    <span class="product-volume">Pop • Single 7"</span>
+                    <span class="product-old-price">R$ 139,90</span>
+                    <span class="product-price">R$ 111,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="20% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/sabrina carpenter tears single.webp" alt="Tears Single">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Tears (Single)</h4>
+                    <span class="product-volume">Pop • Single 7"</span>
+                    <span class="product-old-price">R$ 139,90</span>
+                    <span class="product-price">R$ 111,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="20% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/santa tell me ariana grande single.webp" alt="Santa Tell Me Single">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Santa Tell Me (Single)</h4>
+                    <span class="product-volume">Pop • Single 7"</span>
+                    <span class="product-old-price">R$ 139,90</span>
+                    <span class="product-price">R$ 111,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="25% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/pretty posion nessa barrett.webp" alt="Pretty Poison">
+                    </div>
+                    <span class="product-brand">Nessa Barrett</span>
+                    <h4 class="product-name">Pretty Poison</h4>
+                    <span class="product-volume">Alt-Pop • LP</span>
+                    <span class="product-old-price">R$ 239,90</span>
+                    <span class="product-price">R$ 179,90</span>
+                </article>
+
+                <article class="product-card promo-card" data-discount="20% OFF">
+                    <div class="product-image-wrapper">
+                        <img src="img/AR-addison rae.jpg" alt="AR - Addison Rae">
+                    </div>
+                    <span class="product-brand">Addison Rae</span>
+                    <h4 class="product-name">AR (EP)</h4>
+                    <span class="product-volume">Pop • EP Vinil</span>
+                    <span class="product-old-price">R$ 219,90</span>
+                    <span class="product-price">R$ 175,90</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== 7. ESGOTADOS ==================== -->
+        <section id="esgotados" class="category-section reveal" data-category="esgotados">
+            <div class="section-header-row">
+                <h2 class="category-title">Esgotados</h2>
+                <span class="section-subtitle">Tiragens limitadas que já tiveram todo o estoque vendido</span>
+            </div>
+
+            <div class="products-grid">
+                <article class="product-card sold-out">
+                    <div class="product-image-wrapper">
+                        <img src="img/ariana grande sweetener vinil esclusivo esgotado.webp" alt="Sweetener Vinil Exclusivo Esgotado">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Sweetener (Edição Limitada Exclusiva)</h4>
+                    <span class="product-volume">Pop • Tiragem Esgotada</span>
+                    <span class="product-price">R$ 349,90</span>
+                </article>
+
+                <article class="product-card sold-out">
+                    <div class="product-image-wrapper">
+                        <img src="img/petal ari capa alternativa esgotado.webp" alt="Capa Alternativa Esgotado">
+                    </div>
+                    <span class="product-brand">Ariana Grande</span>
+                    <h4 class="product-name">Edição Capa Alternativa</h4>
+                    <span class="product-volume">Pop • Tiragem Esgotada</span>
+                    <span class="product-price">R$ 329,90</span>
+                </article>
+
+                <article class="product-card sold-out">
+                    <div class="product-image-wrapper">
+                        <img src="img/folklore taylor vinil duplo esgotado.jpg" alt="Folklore Vinil Duplo Esgotado">
+                    </div>
+                    <span class="product-brand">Taylor Swift</span>
+                    <h4 class="product-name">Folklore (Vinil Duplo)</h4>
+                    <span class="product-volume">Indie Folk • Tiragem Esgotada</span>
+                    <span class="product-price">R$ 339,90</span>
+                </article>
+
+                <article class="product-card sold-out">
+                    <div class="product-image-wrapper">
+                        <img src="img/taylor swift THE ERAS TOUR VINIL DUPLO ESGOTADO.webp" alt="The Eras Tour Vinil Duplo Esgotado">
+                    </div>
+                    <span class="product-brand">Taylor Swift</span>
+                    <h4 class="product-name">The Eras Tour (Vinil Duplo)</h4>
+                    <span class="product-volume">Pop • Tiragem Esgotada</span>
+                    <span class="product-price">R$ 399,90</span>
+                </article>
+
+                <article class="product-card sold-out">
+                    <div class="product-image-wrapper">
+                        <img src="img/mans best friend sabrina exclusivo com mais 1 track capa alternativa esgotado.webp" alt="Man's Best Friend Exclusivo +1 Track">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Man's Best Friend (+1 Bonus Track — Capa Alternativa)</h4>
+                    <span class="product-volume">Pop • Tiragem Esgotada</span>
+                    <span class="product-price">R$ 339,90</span>
+                </article>
+
+                <article class="product-card sold-out">
+                    <div class="product-image-wrapper">
+                        <img src="img/mans beste friend sabrina capa alternativa esgotado.webp" alt="Man's Best Friend Capa Alternativa">
+                    </div>
+                    <span class="product-brand">Sabrina Carpenter</span>
+                    <h4 class="product-name">Man's Best Friend (Capa Alternativa)</h4>
+                    <span class="product-volume">Pop • Tiragem Esgotada</span>
+                    <span class="product-price">R$ 319,90</span>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">SOUND ARCHIVE</div>
+            <p class="footer-legal">Discos de vinil originais, prensagens especiais e edições de colecionador.</p>
+            <div class="footer-info">
+                <p>Av. Paulista, 1500 — São Paulo, SP • Contato: (11) 99999-0000 • contato@soundarchive.com.br</p>
+                <p>Envio com embalagem reforçada anti-impacto para todo o Brasil.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- TOAST & OVERLAY -->
+    <div class="toast-alert" id="toastAlert"></div>
+    <div class="overlay-backdrop" id="overlayBackdrop"></div>
+
+    <!-- CARRINHO LATERAL -->
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+        <div class="drawer-header">
+            <h2>Seu Carrinho</h2>
+            <button type="button" class="btn-close" id="closeCartBtn" aria-label="Fechar carrinho">×</button>
+        </div>
+
+        <div class="drawer-body" id="cartItemsContainer">
+            <p class="empty-cart-msg">Seu carrinho está vazio.</p>
+        </div>
+
+        <div class="drawer-footer">
+            <div class="cart-subtotal-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotalValue">R$ 0,00</span>
+            </div>
+            <div class="cart-subtotal-row">
+                <span>Taxa de Entrega</span>
+                <span id="cartShippingValue">A calcular</span>
+            </div>
+            <div class="cart-total-row">
+                <span>Total</span>
+                <span id="cartTotalValue">R$ 0,00</span>
+            </div>
+            <button type="button" class="btn-primary-full" id="goToCheckoutBtn" disabled>Finalizar Compra</button>
+        </div>
+    </aside>
+
+    <!-- MODAL DE LOGIN / CADASTRO COM TERMOS -->
+    <div class="checkout-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+        <div class="modal-top">
+            <h2 id="authTitle">Minha Conta</h2>
+            <button type="button" class="btn-close" id="closeAuthBtn" aria-label="Fechar">×</button>
+        </div>
+
+        <div class="auth-tabs">
+            <button type="button" class="auth-tab active" data-tab="login">Entrar</button>
+            <button type="button" class="auth-tab" data-tab="register">Cadastrar</button>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="loginEmail">E-mail</label>
+                <input type="email" id="loginEmail" placeholder="seu@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Senha</label>
+                <input type="password" id="loginPassword" placeholder="••••••••" required>
+            </div>
+            <div class="terms-check">
+                <input type="checkbox" id="loginTerms" required>
+                <label for="loginTerms">Li e aceito os <a href="#" id="openTermsFromLogin">Termos de Uso e Política de Privacidade</a>.</label>
+            </div>
+            <button type="submit" class="btn-primary-full">Entrar na Conta</button>
+        </form>
+
+        <form id="registerForm" style="display: none;">
+            <div class="form-group">
+                <label for="regName">Nome Completo</label>
+                <input type="text" id="regName" placeholder="Seu nome completo" required>
+            </div>
+            <div class="form-group">
+                <label for="regEmail">E-mail</label>
+                <input type="email" id="regEmail" placeholder="seu@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="regPassword">Criar Senha</label>
+                <input type="password" id="regPassword" placeholder="Mínimo 6 caracteres" minlength="6" required>
+            </div>
+            <div class="terms-check">
+                <input type="checkbox" id="regTerms" required>
+                <label for="regTerms">Concordo com os <a href="#" id="openTermsFromReg">Termos de Uso, Política de Privacidade</a> e envio de pedidos.</label>
+            </div>
+            <button type="submit" class="btn-primary-full">Criar Cadastro</button>
+        </form>
+
+        <div id="loggedAccountBox" style="display: none; text-align: center;">
+            <p style="margin-bottom: 8px; font-size: 0.9rem; color: var(--text-secondary);">Conectado como:</p>
+            <h3 id="loggedUserName" style="margin-bottom: 4px;"></h3>
+            <p id="loggedUserEmail" style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 20px;"></p>
+            <button type="button" class="btn-secondary-full" id="logoutBtn">Sair da Conta</button>
+        </div>
+    </div>
+
+    <!-- MODAL DE TERMOS DE USO -->
+    <div class="checkout-modal" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+        <div class="modal-top">
+            <h2 id="termsTitle">Termos de Uso & Privacidade</h2>
+            <button type="button" class="btn-close" id="closeTermsBtn" aria-label="Fechar">×</button>
+        </div>
+        <div class="terms-content">
+            <p><strong>1. Cadastro e Segurança:</strong> Ao se cadastrar na Sound Archive, você concorda em fornecer informações verdadeiras para entrega e faturamento.</p>
+            <p><strong>2. Produtos e Edições Limitadas:</strong> Discos na aba "Esgotados" são tiragens de arquivo sem previsão imediata de reposição.</p>
+            <p><strong>3. Entrega e Frete:</strong> Os pedidos são enviados em embalagens especiais reforçadas para vinis. O valor é calculado automaticamente pelo CEP informado.</p>
+            <p><strong>4. Privacidade (LGPD):</strong> Seus dados são utilizados exclusivamente para processamento de pedidos e emissão de comprovantes.</p>
+        </div>
+        <button type="button" class="btn-primary-full" id="acceptTermsModalBtn">Li e Concordo</button>
+    </div>
+
+    <!-- MODAL DE CHECKOUT + API DE CEP + PAGAMENTO -->
+    <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+        <div id="paymentStep">
+            <div class="modal-top">
+                <h2 id="checkoutTitle">Finalizar Pedido</h2>
+                <button type="button" class="btn-close" id="closeCheckoutBtn" aria-label="Fechar">×</button>
+            </div>
+
+            <div class="form-group">
+                <label for="customerName">Nome Completo</label>
+                <input type="text" id="customerName" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="shipping-box">
+                <label class="section-mini-label">Endereço de Entrega (Busca automática por CEP)</label>
+                <div class="cep-row">
+                    <input type="text" id="cepInput" placeholder="00000-000" maxlength="9">
+                    <button type="button" class="btn-cep" id="searchCepBtn">Calcular Frete</button>
+                </div>
+                <p id="cepStatusMsg" class="cep-status"></p>
+
+                <div id="addressFields" style="display: none;">
+                    <div class="form-group">
+                        <label for="streetInput">Rua / Logradouro</label>
+                        <input type="text" id="streetInput" readonly>
+                    </div>
+                    <div class="card-row">
+                        <div class="form-group">
+                            <label for="numberInput">Número</label>
+                            <input type="text" id="numberInput" placeholder="Ex: 123">
+                        </div>
+                        <div class="form-group">
+                            <label for="neighborhoodInput">Bairro</label>
+                            <input type="text" id="neighborhoodInput" readonly>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cityStateInput">Cidade / UF</label>
+                        <input type="text" id="cityStateInput" readonly>
+                    </div>
+                </div>
+
+                <div class="shipping-summary">
+                    <span>Taxa de Entrega:</span>
+                    <strong id="modalShippingFee">Informe o CEP</strong>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Escolha a forma de pagamento</label>
+                <div class="payment-methods-grid">
+                    <div class="payment-option selected" data-method="pix">
+                        <img src="img/pix.jpg" alt="PIX">
+                        <span>PIX</span>
+                    </div>
+                    <div class="payment-option" data-method="credito">
+                        <img src="img/cartão de crédito.jpg" alt="Cartão de Crédito">
+                        <span>Crédito</span>
+                    </div>
+                    <div class="payment-option" data-method="debito">
+                        <img src="img/cartão de debito.png" alt="Cartão de Débito">
+                        <span>Débito</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="pixFields">
+                <div class="pix-box">
+                    <p style="font-weight: 500; font-size: 0.9rem;">Escaneie o QR Code para pagar</p>
+                    <img id="qrCodeImage" class="qr-code-img" src="" alt="QR Code PIX">
+                    <p style="font-size: 0.82rem; color: var(--text-secondary);">Total com frete: <strong id="pixTotalDisplay">R$ 0,00</strong></p>
+                    <div class="pix-copy-code" id="pixCopyPasteCode"></div>
+                    <button type="button" class="btn-secondary-full" id="copyPixBtn">Copiar Código PIX</button>
+                </div>
+            </div>
+
+            <div id="cardFields" style="display: none;">
+                <div class="form-group">
+                    <label for="cardNumber">Número do Cartão</label>
+                    <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19">
+                </div>
+                <div class="form-group">
+                    <label for="cardHolder">Nome Impresso no Cartão</label>
+                    <input type="text" id="cardHolder" placeholder="COMO ESTÁ NO CARTÃO">
+                </div>
+                <div class="card-row">
+                    <div class="form-group">
+                        <label for="cardExpiry">Validade</label>
+                        <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5">
+                    </div>
+                    <div class="form-group">
+                        <label for="cardCvv">CVV</label>
+                        <input type="text" id="cardCvv" placeholder="123" maxlength="4">
+                    </div>
+                </div>
+                <div class="form-group" id="installmentsGroup">
+                    <label for="cardInstallments">Parcelamento</label>
+                    <select id="cardInstallments"></select>
+                </div>
+            </div>
+
+            <div class="checkout-final-bar">
+                <span>Total Final:</span>
+                <strong id="checkoutGrandTotal">R$ 0,00</strong>
+            </div>
+
+            <button type="button" class="btn-primary-full" id="confirmPaymentBtn">Confirmar Pagamento</button>
+        </div>
+
+        <div id="receiptStep" style="display: none;">
+            <div class="modal-top">
+                <h2>Comprovante</h2>
+                <button type="button" class="btn-close" id="closeReceiptBtn" aria-label="Fechar">×</button>
+            </div>
+
+            <div class="receipt-box" id="receiptContent"></div>
+
+            <button type="button" class="btn-primary-full" id="downloadReceiptBtn">Baixar Comprovante (.txt)</button>
+            <button type="button" class="btn-secondary-full" onclick="window.print()">Imprimir Comprovante</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
